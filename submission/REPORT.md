@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Thị Dung (cá nhân) · Máy: Colab T4 (train, compare, export); CPU local cho mask audit · Adapter: live do tôi tự train trên Colab
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3A-Track3-Day21-NguyenThiDung-2A202603508-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: chưa upload kịp trước deadline (adapter và GGUF đang nằm trên Colab và máy local, sẽ bổ sung link) · Công cụ AI đã dùng: Claude Code (hỗ trợ chạy lệnh, đọc lỗi, soạn nháp báo cáo)
+Link adapter / GGUF: [Google Drive · lab21](https://drive.google.com/drive/folders/1HNLOYS_Cd67uSYQ24cXer5mshOx80VyX?usp=sharing) (adapter `n21-lora` + file GGUF) · Công cụ AI đã dùng: Claude Code (hỗ trợ chạy lệnh, đọc lỗi, soạn nháp báo cáo)
 
 ## 1 · Mask audit
 Chỉ quyết định cuối của mỗi dòng (`<tool_call>…</tool_call><|im_end|>`) được tính loss: 37/1194 token (3.1%) ở row mẫu A-0002. System prompt, câu hỏi user, các lượt trước và mọi tool result bị loại. Tool result là lời của database chứ không phải của model; nếu train lên đó, model học cách tự bịa observation.
